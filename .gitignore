@@ -1,0 +1,12 @@
+node_modules/
+artifacts/
+cache/
+typechain-types/
+dapp/node_modules/
+dapp/dist/
+remix/
+evidence/
+.env
+.env.*
+*.log
+.DS_Store

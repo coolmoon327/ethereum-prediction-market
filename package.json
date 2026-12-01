@@ -1,0 +1,24 @@
+{
+  "name": "ethereum-prediction-market",
+  "version": "1.0.0",
+  "description": "Ethereum-based prediction market prototype with public FPMM trading, conditional tokens, bonded reporting, committee dispute voting, and a role-specific React DApp.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:dapp": "npm --prefix dapp test",
+    "test:all": "npm test && npm --prefix dapp test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "evaluate": "hardhat run scripts/evaluate.js",
+    "demo:local": "hardhat run scripts/deploy-demo.js --network localhost",
+    "keeper:local": "hardhat run scripts/keeper.js --network localhost",
+    "dev": "npm --prefix dapp run dev",
+    "build:dapp": "npm --prefix dapp run build"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.26.3"
+  }
+}
