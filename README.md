@@ -12,6 +12,18 @@ Reference Solidity smart-contract implementation, automated test suite, lifecycl
 
 ---
 
+## DApp Highlights & Visual Walkthrough
+
+For the complete 10-stage illustrated lifecycle (setup, funding, trading, live quote preview, reporting, dispute, committee voting, settlement, chain explorer, and symbol guide), see **[docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)**.
+
+| Liquidity Provision (`FPMM.addFunding`) | Public FPMM Trading (`FPMM.buy`) |
+| :---: | :---: |
+| ![Liquidity Provider Workspace](docs/screenshots/02-lp-funding.png) | ![Trader Workspace](docs/screenshots/03-trader-buy-yes.png) |
+| **2-of-3 Committee Resolution (`Voting.castVote`)** | **Receipt-Based Chain Explorer** |
+| ![Committee Voting Resolution](docs/screenshots/07-voter-committee-decision.png) | ![Local Chain Explorer](docs/screenshots/09-chain-explorer.png) |
+
+---
+
 ## Repository Structure
 
 ```text
@@ -33,13 +45,16 @@ scripts/
 dapp/
   src/                    # React + Vite + ethers v6 role-based web DApp & Chain Explorer
   test/                   # 15 DApp unit tests (quoting math, receipt decoding, cost aggregation)
+docs/
+  WALKTHROUGH.md          # Complete 10-stage illustrated experimental walkthrough
+  screenshots/            # Uniform 1440x900 (@2x Retina) DApp workflow screenshots
 ```
 
 ---
 
 ## Prerequisites
 
-- **Node.js** 20+ (verified on Node.js 24.22.x)
+- **Node.js** 20+ (verified on Node.js 20 LTS and 24.22.x)
 - **npm** 10+
 - Solidity compiler `0.8.28` (automatically managed by Hardhat; settings: `viaIR: true`, optimizer `200` runs, EVM target `paris`)
 

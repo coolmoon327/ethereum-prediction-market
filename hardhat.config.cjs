@@ -1,6 +1,6 @@
-import "@nomicfoundation/hardhat-toolbox";
+require("@nomicfoundation/hardhat-toolbox");
 
-export default {
+module.exports = {
   solidity: {
     version: "0.8.28",
     settings: { evmVersion: "paris", viaIR: true, optimizer: { enabled: true, runs: 200 } }
